@@ -1,0 +1,47 @@
+[
+  {
+    "id": "3f5b9a2e-4c1d-4b6a-9f2a-1d3e7b8c9a01",
+    "name": "Aspirin",
+    "description": "Pain reliever and fever reducer",
+    "price": 4.99,
+    "inStock": true,
+    "manufacturer": "HealthCorp",
+    "expiryDate": "2026-12-31"
+  },
+  {
+    "id": "d2a1b7f4-9b3e-4f6c-8e5a-2c4d9f0b7e22",
+    "name": "Amoxicillin",
+    "description": "Antibiotic for bacterial infections",
+    "price": 12.5,
+    "inStock": true,
+    "manufacturer": "PharmaInc",
+    "expiryDate": "2026-04-30"
+  },
+  {
+    "id": "8c7e2f10-6a4b-4123-b9d8-5f2a0c3e4b11",
+    "name": "Lisinopril",
+    "description": "Used to treat high blood pressure",
+    "price": 9.75,
+    "inStock": false,
+    "manufacturer": "CardioMed",
+    "expiryDate": "2028-03-31"
+  },
+  {
+    "id": "a9e3c6b2-5f4d-4867-9a2b-0d1c8e7f3a33",
+    "name": "Metformin",
+    "description": "Used to control high blood sugar in type 2 diabetes",
+    "price": 7.2,
+    "inStock": true,
+    "manufacturer": "GlucoCare",
+    "expiryDate": "2025-11-30"
+  },
+  {
+    "id": "f1b2c3d4-e5f6-4718-9a0b-1c2d3e4f5a66",
+    "name": "Omeprazole",
+    "description": "Proton pump inhibitor for acid reflux",
+    "price": 11.0,
+    "inStock": true,
+    "manufacturer": "Digestive Solutions",
+    "expiryDate": "2027-09-30"
+  }
+]
